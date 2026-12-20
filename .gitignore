@@ -1,0 +1,11 @@
+data/raw/*
+!data/raw/README.md
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+.vscode/
+.DS_Store
+Thumbs.db
